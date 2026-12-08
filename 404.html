@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found | The Tusker Resort and Restaurant</title>
+<meta name="robots" content="noindex">
+<style>
+  body { margin:0; min-height:100vh; display:grid; place-items:center; background:#08180F; color:#F7F3EA; font-family:Georgia, serif; text-align:center; padding:24px; box-sizing:border-box; }
+  h1 { font-weight:400; font-size:clamp(28px,5vw,44px); margin:0 0 12px; }
+  p { color:#B4C5B9; font-family:system-ui, sans-serif; margin:0 0 28px; }
+  a { display:inline-block; background:#C0913F; color:#0B1A12; padding:14px 26px; text-decoration:none; font-family:system-ui, sans-serif; font-weight:600; letter-spacing:.08em; text-transform:uppercase; font-size:13px; }
+</style>
+</head>
+<body>
+<div>
+<h1>This path leads into the forest.</h1>
+<p>The page you were looking for isn't here.</p>
+<a id="home" href="./">Back to The Tusker</a>
+</div>
+<script>
+  // GitHub Pages serves this file for any missing path; send visitors to the site root.
+  var base = location.pathname.indexOf("/The-tusker-resort-and-restaurant/") === 0 ? "/The-tusker-resort-and-restaurant/" : "/";
+  document.getElementById("home").setAttribute("href", base);
+</script>
+</body>
+</html>
