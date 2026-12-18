@@ -1,5 +1,6 @@
 # The Tusker Resort and Restaurant - all search engines and AI search assistants are welcome.
 User-agent: *
 Allow: /
+Disallow: /staff/
 
 Sitemap: https://tuskerresortandrestaurant.com/sitemap.xml
